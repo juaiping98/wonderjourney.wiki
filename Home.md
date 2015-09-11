@@ -1,1 +1,1 @@
-Welcome to the testhci wiki!
+Welcome to the wonderjourney wiki!
